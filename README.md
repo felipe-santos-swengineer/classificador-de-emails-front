@@ -31,7 +31,7 @@ Frontend React/Next.js para enviar e-mails à API de classificação e exibir re
     yarn
 
 3. Configure a variável de ambiente para a API backend:
-    API_HOST='SEU HOST AQUI'
+    NEXT_PUBLIC_API_HOST='SEU HOST AQUI'
 
 4. Execute a aplicação
     npm run dev

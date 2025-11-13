@@ -10,7 +10,7 @@ export default function EmailAnalyzer() {
   const [result, setResult] = useState<{ categoria?: string; resposta?: string } | null>(null);
   const [file, setFile] = useState<File | null>(null);
 
-  const API = process.env.API_HOST || "http://127.0.0.1:8000";
+  const API = process.env.NEXT_PUBLIC_API_HOST || "http://127.0.0.1:8000";
 
   const handleTextChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
     setEmailText(e.target.value);
@@ -62,7 +62,7 @@ export default function EmailAnalyzer() {
   };
 
   useEffect(() => {
-    fetch(process.env.API_HOST || "http://127.0.0.1:8000")
+    fetch(API || "http://127.0.0.1:8000")
       .then((res) => res.json())
       .then((data) => console.log("Resposta da API:", data));
   }, []);
