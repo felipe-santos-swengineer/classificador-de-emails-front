@@ -62,7 +62,7 @@ export default function EmailAnalyzer() {
   };
 
   useEffect(() => {
-    fetch("http://127.0.0.1:8000/")
+    fetch(process.env.API_HOST || "http://127.0.0.1:8000")
       .then((res) => res.json())
       .then((data) => console.log("Resposta da API:", data));
   }, []);
